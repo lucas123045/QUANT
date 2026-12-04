@@ -21841,3 +21841,124 @@ See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace 
 2026-12-04 09:52:41,752 INFO httpx2: HTTP Request: GET http://testserver/api/evidencias?base=teste "HTTP/1.1 200 OK"
 2026-12-04 09:52:41,986 INFO agendado: vitrine: {"real": {"noticias": 2746, "execucoes": 45, "operacoes": 22, "simulacao": "ok"}, "teste": {"noticias": 0, "execucoes": 0, "operacoes": 0, "simulacao": "sem_dados"}}
 2026-12-04 09:52:41,986 INFO agendado: ==== fim: vitrine (ok)
+2026-12-04 18:31:59,220 INFO agendado: ==== início: pipeline
+2026-12-04 18:31:59,711 INFO src.news: InfoMoney (geral): 10 itens novos na janela
+2026-12-04 18:31:59,940 INFO src.news: Money Times (geral): 10 itens novos na janela
+2026-12-04 18:32:01,407 INFO src.news: InfoMoney (PETR4): 0 itens novos na janela
+2026-12-04 18:32:02,149 INFO src.news: InfoMoney (VALE3): 2 itens novos na janela
+2026-12-04 18:32:02,758 INFO src.news: InfoMoney (ITUB4): 1 itens novos na janela
+2026-12-04 18:32:02,857 INFO src.news: InfoMoney (BBDC4): 0 itens novos na janela
+2026-12-04 18:32:03,568 INFO src.news: Money Times (PETR4): 1 itens novos na janela
+2026-12-04 18:32:04,100 INFO src.news: Money Times (VALE3): 0 itens novos na janela
+2026-12-04 18:32:04,711 INFO src.news: Money Times (ITUB4): 1 itens novos na janela
+2026-12-04 18:32:05,273 INFO src.news: Money Times (BBDC4): 2 itens novos na janela
+2026-12-04 18:32:05,694 INFO src.news: Money Times (ABEV3): 0 itens novos na janela
+2026-12-04 18:32:06,329 INFO src.cvm: CVM: 0 fato(s) relevante(s) novo(s) da carteira desde 2026-11-24
+2026-12-04 18:32:06,351 INFO src.main: Coleta: 22 itens novos nesta execução (49 no dia)
+2026-12-04 18:32:06,747 INFO src.archive: Arquivados 22 novos de 49 coletados
+2026-12-04 18:32:06,809 INFO src.llm: Chamando LLM openai:gpt-4.1-2025-04-14 (temperatura aplicada=0.0)
+2026-12-04 18:32:07,655 INFO httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-04 18:32:07,656 ERROR src.main: Extração falhou para https://www.infomoney.com.br/mercados/payroll-balanca-comercial-pacote-fiscal-agenda-04122026/: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lUgA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-12-04 18:32:07,656 INFO src.llm: Chamando LLM openai:gpt-4.1-2025-04-14 (temperatura aplicada=0.0)
+2026-12-04 18:32:07,845 INFO httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-04 18:32:07,845 ERROR src.main: Extração falhou para https://www.infomoney.com.br/mercados/compass-pass3-de-ipo-a-queda-de-6-o-que-esperar-da-acao/: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lUgA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-12-04 18:32:07,846 INFO src.llm: Chamando LLM openai:gpt-4.1-2025-04-14 (temperatura aplicada=0.0)
+2026-12-04 18:32:07,901 INFO httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-04 18:32:07,901 ERROR src.main: Extração falhou para https://www.infomoney.com.br/mercados/vale-nao-planeja-ipo-da-vbm-e-aposta-na-geracao-de-caixa-para-financiar-cobre/: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lUgA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-12-04 18:32:07,901 INFO src.llm: Chamando LLM openai:gpt-4.1-2025-04-14 (temperatura aplicada=0.0)
+2026-12-04 18:32:08,101 INFO httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-04 18:32:08,101 ERROR src.main: Extração falhou para https://www.infomoney.com.br/onde-investir/no-brasil-o-entediante-e-bom-as-acoes-que-a-itau-asset-prefere-para-2027/: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lUgA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-12-04 18:32:08,102 INFO src.llm: Chamando LLM openai:gpt-4.1-2025-04-14 (temperatura aplicada=0.0)
+2026-12-04 18:32:08,170 INFO httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-04 18:32:08,170 ERROR src.main: Extração falhou para https://www.moneytimes.com.br/setor-aereo-tera-auxilio-de-r-3-bilhoes-em-capital-de-giro-com-garantia-da-uniao-fets/: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lUgA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-12-04 18:32:08,170 INFO src.llm: Chamando LLM openai:gpt-4.1-2025-04-14 (temperatura aplicada=0.0)
+2026-12-04 18:32:08,259 INFO httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-04 18:32:08,260 ERROR src.main: Extração falhou para https://www.infomoney.com.br/mercados/vale-projeta-ebitda-de-ate-us-23-bilhoes-em-2032-e-admite-aquisicoes-seletivas/: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lUgA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-12-04 18:32:08,260 INFO src.llm: Chamando LLM openai:gpt-4.1-2025-04-14 (temperatura aplicada=0.0)
+2026-12-04 18:32:08,305 INFO httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-04 18:32:08,305 ERROR src.main: Extração falhou para https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-111-pressionado-por-incertezas-fiscais-davs/: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lUgA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-12-04 18:32:08,305 INFO src.llm: Chamando LLM openai:gpt-4.1-2025-04-14 (temperatura aplicada=0.0)
+2026-12-04 18:32:08,359 INFO httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-04 18:32:08,360 ERROR src.main: Extração falhou para https://www.moneytimes.com.br/o-que-mudou-nos-mercados-apos-o-trabuco-gestores-do-itau-projetam-2027-mlim/: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lUgA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-12-04 18:32:08,360 INFO src.llm: Chamando LLM openai:gpt-4.1-2025-04-14 (temperatura aplicada=0.0)
+2026-12-04 18:32:08,481 INFO httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-04 18:32:08,481 ERROR src.main: Extração falhou para https://www.moneytimes.com.br/nubank-discriminado-entenda-a-resolucao-do-cade-que-pode-punir-banco-do-brasil-bradesco-caixa-e-santander/: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lUgA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-12-04 18:32:08,482 INFO src.llm: Chamando LLM openai:gpt-4.1-2025-04-14 (temperatura aplicada=0.0)
+2026-12-04 18:32:08,566 INFO httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-04 18:32:08,567 ERROR src.main: Extração falhou para https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lUgA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-12-04 18:32:08,567 INFO src.llm: Chamando LLM openai:gpt-4.1-2025-04-14 (temperatura aplicada=0.0)
+2026-12-04 18:32:08,631 INFO httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-04 18:32:08,631 ERROR src.main: Extração falhou para https://www.infomoney.com.br/mercados/equatorial-itau-prio-suzano-santander-toky-e-mais-acoes-para-acompanhar-hoje/: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lUgA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-12-04 18:32:08,631 INFO src.llm: Chamando LLM openai:gpt-4.1-2025-04-14 (temperatura aplicada=0.0)
+2026-12-04 18:32:08,750 INFO httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-04 18:32:08,751 ERROR src.main: Extração falhou para https://www.moneytimes.com.br/nubank-roxo34-raizen-raiz55-suzano-suzb3-e-outros-destaques-desta-sexta-feira-mlem/: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lUgA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-12-04 18:32:08,751 INFO src.llm: Chamando LLM openai:gpt-4.1-2025-04-14 (temperatura aplicada=0.0)
+2026-12-04 18:32:08,812 INFO httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-04 18:32:08,812 ERROR src.main: Extração falhou para https://www.moneytimes.com.br/o-valor-que-a-elo-vai-desembolsar-por-naming-rights-de-arena-mane-garrincha/: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lUgA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-12-04 18:32:08,813 INFO src.llm: Chamando LLM openai:gpt-4.1-2025-04-14 (temperatura aplicada=0.0)
+2026-12-04 18:32:08,881 INFO httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-04 18:32:08,882 ERROR src.main: Extração falhou para https://www.moneytimes.com.br/brasil-distribuiu-us-72-bilhoes-em-dividendos-no-3o-trimestre-veja-a-empresa-que-mais-pagou-seus-acionistas-mlem/: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lUgA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-12-04 18:32:08,882 INFO src.llm: Chamando LLM openai:gpt-4.1-2025-04-14 (temperatura aplicada=0.0)
+2026-12-04 18:32:08,952 INFO httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-04 18:32:08,953 ERROR src.main: Extração falhou para https://www.moneytimes.com.br/volta-caffarelli-possivel-retorno-ao-comando-do-banco-do-brasil-bbas3-ganha-torcida-de-peso-seria-fantastico-diz-ex-ceo-do-bb-miql/: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lUgA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-12-04 18:32:08,972 WARNING src.backup: O backup está em /tmp/quant-backup, no mesmo volume dos dados (/). Uma falha desse disco pode atingir os dois; configure QUANT_BACKUP_DIR para uma pasta sincronizada ou outro disco.
+2026-12-04 18:32:10,889 INFO agendado: resumo: {"coletados": 49, "novos_arquivados": 46, "eventos_validos": 0, "operacoes": 0, "por_fonte": {"InfoMoney": 22, "Money Times": 27}, "backup": "/tmp/quant-backup/quant-dados-2026-12-04_153159.zip"}
+2026-12-04 18:32:10,889 INFO agendado: ==== fim: pipeline (ok)
+2026-12-04 18:32:11,042 INFO agendado: ==== início: vitrine
+2026-12-04 18:32:11,845 ERROR agendado: ==== fim: vitrine (FALHOU)
+Traceback (most recent call last):
+  File "/home/runner/work/QUANT/QUANT/src/agendado.py", line 83, in main
+    TAREFAS[args.tarefa]()
+  File "/home/runner/work/QUANT/QUANT/src/agendado.py", line 64, in _vitrine
+    resumo = exportar.exportar()  # VitrineEncolheu sobe e vira falha no log
+             ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/QUANT/QUANT/src/web/exportar.py", line 89, in exportar
+    _gravar(novo / "status.json", obter("/api/status"))
+                                  ^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/QUANT/QUANT/src/web/exportar.py", line 80, in obter
+    resposta = cliente.get(url)
+               ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httpx2/_client.py", line 1113, in get
+    return self.request(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/starlette/testclient.py", line 518, in request
+    return super().request(
+           ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httpx2/_client.py", line 794, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httpx2/_client.py", line 977, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httpx2/_client.py", line 1005, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httpx2/_client.py", line 1040, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httpx2/_client.py", line 1073, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/starlette/testclient.py", line 419, in handle_request
+    stack.close()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/contextlib.py", line 618, in close
+    self.__exit__(None, None, None)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/contextlib.py", line 610, in __exit__
+    raise exc_details[1]
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/contextlib.py", line 595, in __exit__
+    if cb(*exc_details):
+       ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/starlette/testclient.py", line 399, in close_app
+    raise exception
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/anyio/from_thread.py", line 272, in _call_func
+    retval = await retval_or_awaitable
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/starlette/testclient.py", line 366, in run_app
+    await self.app(scope, receive, send)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/fastapi/applications.py", line 1229, in __call__
+    await self._native_telemetry(
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/fastapi/telemetry/_asgi.py", line 332, in __call__
+    logger=_logs.get_logger(
+           ^^^^^^^^^^^^^^^^^
+TypeError: get_logger() takes 1 positional argument but 3 positional arguments (and 1 keyword-only argument) were given
+
