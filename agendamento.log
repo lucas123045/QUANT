@@ -33409,3 +33409,145 @@ TypeError: get_logger() takes 1 positional argument but 3 positional arguments (
 2026-12-30 06:57:45,420 INFO httpx2: HTTP Request: GET http://testserver/api/evidencias?base=teste "HTTP/1.1 200 OK"
 2026-12-30 06:57:45,423 INFO agendado: vitrine: {"real": {"noticias": 3988, "execucoes": 71, "operacoes": 22, "simulacao": "erro: Não foi possível montar a simulação: PrecosAlterados: ^BVSP_2026-08-22_2026-12-29.csv: o novo download difere do registrado (ajuste retroativo por proventos?). Os resultados anteriores usaram outros preços."}, "teste": {"noticias": 0, "execucoes": 0, "operacoes": 0, "simulacao": "sem_dados"}}
 2026-12-30 06:57:45,423 INFO agendado: ==== fim: vitrine (ok)
+2026-12-30 14:48:21,930 INFO agendado: ==== início: pipeline
+2026-12-30 14:48:22,411 INFO src.news: InfoMoney (geral): 10 itens novos na janela
+2026-12-30 14:48:22,672 INFO src.news: Money Times (geral): 10 itens novos na janela
+2026-12-30 14:48:22,742 INFO src.news: InfoMoney (PETR4): 2 itens novos na janela
+2026-12-30 14:48:22,830 INFO src.news: InfoMoney (VALE3): 0 itens novos na janela
+2026-12-30 14:48:22,909 INFO src.news: InfoMoney (ITUB4): 0 itens novos na janela
+2026-12-30 14:48:22,979 INFO src.news: InfoMoney (BBDC4): 1 itens novos na janela
+2026-12-30 14:48:23,482 INFO src.news: Money Times (PETR4): 1 itens novos na janela
+2026-12-30 14:48:23,984 INFO src.news: Money Times (VALE3): 0 itens novos na janela
+2026-12-30 14:48:24,492 INFO src.news: Money Times (ITUB4): 0 itens novos na janela
+2026-12-30 14:48:24,884 INFO src.news: Money Times (BBDC4): 0 itens novos na janela
+2026-12-30 14:48:25,264 INFO src.news: Money Times (ABEV3): 0 itens novos na janela
+2026-12-30 14:48:25,869 INFO src.cvm: CVM: 0 fato(s) relevante(s) novo(s) da carteira desde 2026-12-20
+2026-12-30 14:48:25,890 INFO src.main: Coleta: 22 itens novos nesta execução (43 no dia)
+2026-12-30 14:48:26,249 INFO src.archive: Arquivados 22 novos de 43 coletados
+2026-12-30 14:48:26,324 INFO src.llm: Chamando LLM openai:gpt-4.1-2025-04-14 (temperatura aplicada=0.0)
+2026-12-30 14:48:27,039 INFO httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-30 14:48:27,039 ERROR src.main: Extração falhou para https://www.moneytimes.com.br/banco-do-brasil-bbas3-ganha-folego-na-b3-com-rossano-maranhao-mas-o-que-fazer-com-a-acao-agora-miql/: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lUgA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-12-30 14:48:27,040 INFO src.llm: Chamando LLM openai:gpt-4.1-2025-04-14 (temperatura aplicada=0.0)
+2026-12-30 14:48:27,157 INFO httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-30 14:48:27,158 ERROR src.main: Extração falhou para https://www.moneytimes.com.br/petr4-itub4-e-vale3-podem-pagar-uma-terceira-renda-aos-seus-acionistas-em-2027-confira-lbrdis636/: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lUgA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-12-30 14:48:27,158 INFO src.llm: Chamando LLM openai:gpt-4.1-2025-04-14 (temperatura aplicada=0.0)
+2026-12-30 14:48:27,223 INFO httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-30 14:48:27,224 ERROR src.main: Extração falhou para https://www.moneytimes.com.br/aegea-recebe-investimento-indireto-de-r-15-bilhao-e-aprova-cisao-de-negocio-de-residuos-jcav/: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lUgA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-12-30 14:48:27,224 INFO src.llm: Chamando LLM openai:gpt-4.1-2025-04-14 (temperatura aplicada=0.0)
+2026-12-30 14:48:27,282 INFO httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-30 14:48:27,283 ERROR src.main: Extração falhou para https://www.moneytimes.com.br/fii-anuncia-compra-de-galpao-logistico-por-r-190-milhoes-e-preve-impacto-na-cota-ifix-avanca-jcav/: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lUgA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-12-30 14:48:27,283 INFO src.llm: Chamando LLM openai:gpt-4.1-2025-04-14 (temperatura aplicada=0.0)
+2026-12-30 14:48:27,356 INFO httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-30 14:48:27,356 ERROR src.main: Extração falhou para https://www.infomoney.com.br/mercados/petrobras-petr4-2027-analise-tecnica-fundamentos/: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lUgA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-12-30 14:48:27,356 INFO src.llm: Chamando LLM openai:gpt-4.1-2025-04-14 (temperatura aplicada=0.0)
+2026-12-30 14:48:27,434 INFO httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-30 14:48:27,435 ERROR src.main: Extração falhou para https://www.infomoney.com.br/mercados/bradesco-totvs-minerva-e-mais-acoes-para-acompanhar-hoje/: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lUgA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-12-30 14:48:27,435 INFO src.llm: Chamando LLM openai:gpt-4.1-2025-04-14 (temperatura aplicada=0.0)
+2026-12-30 14:48:27,504 INFO httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-30 14:48:27,504 ERROR src.main: Extração falhou para https://www.infomoney.com.br/mercados/ibovespa-fecha-em-alta-com-apoio-de-petrobras-mas-volume-reduzido/: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lUgA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-12-30 14:48:27,504 INFO src.llm: Chamando LLM openai:gpt-4.1-2025-04-14 (temperatura aplicada=0.0)
+2026-12-30 14:48:27,568 INFO httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-30 14:48:27,573 ERROR src.main: Extração falhou para https://www.moneytimes.com.br/posse-de-maranhao-no-bb-depende-de-rito-de-governanca-que-preve-analise-e-decreto-de-nomeacao/: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lUgA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-12-30 14:48:27,573 INFO src.llm: Chamando LLM openai:gpt-4.1-2025-04-14 (temperatura aplicada=0.0)
+2026-12-30 14:48:27,652 INFO httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-30 14:48:27,653 ERROR src.main: Extração falhou para https://www.moneytimes.com.br/ibovespa-fecha-em-alta-de-074-com-mudanca-de-comando-do-banco-do-brasil-bbas3-e-indicadores-economicos-davs/: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lUgA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-12-30 14:48:27,653 INFO src.llm: Chamando LLM openai:gpt-4.1-2025-04-14 (temperatura aplicada=0.0)
+2026-12-30 14:48:27,715 INFO httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-30 14:48:27,716 ERROR src.main: Extração falhou para https://www.moneytimes.com.br/lula-troca-ceo-do-banco-do-brasil-bbas3-rossano-maranhao-tera-missao-indigesta-saiba-o-que-esta-em-jogo-miql/: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************lUgA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-12-30 14:48:27,760 WARNING src.backup: O backup está em /tmp/quant-backup, no mesmo volume dos dados (/). Uma falha desse disco pode atingir os dois; configure QUANT_BACKUP_DIR para uma pasta sincronizada ou outro disco.
+2026-12-30 14:48:30,323 INFO agendado: resumo: {"coletados": 43, "novos_arquivados": 32, "eventos_validos": 0, "operacoes": 0, "por_fonte": {"InfoMoney": 23, "Money Times": 20}, "backup": "/tmp/quant-backup/quant-dados-2026-12-30_114822.zip"}
+2026-12-30 14:48:30,323 INFO agendado: ==== fim: pipeline (ok)
+2026-12-30 14:48:30,587 INFO agendado: ==== início: vitrine
+2026-12-30 14:48:31,250 INFO httpx2: HTTP Request: GET http://testserver/api/status "HTTP/1.1 200 OK"
+2026-12-30 14:48:31,253 INFO httpx2: HTTP Request: GET http://testserver/api/config "HTTP/1.1 200 OK"
+2026-12-30 14:48:41,611 INFO httpx2: HTTP Request: GET http://testserver/api/mercado "HTTP/1.1 200 OK"
+2026-12-30 14:48:41,615 INFO httpx2: HTTP Request: GET http://testserver/api/congelamento "HTTP/1.1 200 OK"
+2026-12-30 14:48:42,461 INFO httpx2: HTTP Request: GET http://testserver/api/cdi "HTTP/1.1 200 OK"
+2026-12-30 14:48:46,335 INFO httpx2: HTTP Request: GET http://testserver/api/evidencias?base=historico "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,322 INFO httpx2: HTTP Request: GET http://testserver/api/funil?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,463 INFO httpx2: HTTP Request: GET http://testserver/api/noticias?base=real&limite=5000 "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,669 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,672 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-30?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,675 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-29?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,677 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-28?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,679 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-27?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,681 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-26?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,684 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-25?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,686 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-24?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,688 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-23?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,690 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-22?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,693 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-21?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,695 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-20?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,697 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-19?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,699 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-18?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,702 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-17?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,705 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-16?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,707 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-15?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,710 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-14?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,712 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-13?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,714 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-12?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,717 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-11?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,719 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-10?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,722 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-09?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,725 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-08?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,727 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-07?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,730 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-06?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,732 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-05?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,735 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-04?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,737 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-03?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,743 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-02?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,746 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-12-01?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,749 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-30?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,812 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-29?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,815 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-28?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,818 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-27?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,821 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-26?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,823 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-25?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,826 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-24?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,829 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-23?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,831 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-22?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,833 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-21?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,836 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-20?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,839 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-19?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,841 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-18?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,843 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-17?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,846 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-16?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,848 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-15?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,851 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-14?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,853 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-13?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,856 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-12?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,858 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-11?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,861 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-10?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,863 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-09?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,866 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-08?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,868 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-07?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,870 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-06?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,873 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-05?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,876 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-04?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,879 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-03?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,885 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-02?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,888 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-11-01?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,892 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-10-31?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,897 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-10-30?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,905 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-10-29?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,911 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-10-28?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,916 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-10-27?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,923 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-10-26?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,928 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-10-25?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,931 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-10-24?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,935 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-10-23?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,941 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-10-22?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,946 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes/2026-10-21?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:36,951 INFO httpx2: HTTP Request: GET http://testserver/api/operacoes?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:37,105 INFO httpx2: HTTP Request: GET http://testserver/api/simulacao?base=real "HTTP/1.1 503 Service Unavailable"
+2026-12-30 14:49:41,057 INFO httpx2: HTTP Request: GET http://testserver/api/pratica?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:44,359 INFO httpx2: HTTP Request: GET http://testserver/api/evidencias?base=real "HTTP/1.1 200 OK"
+2026-12-30 14:49:44,363 INFO httpx2: HTTP Request: GET http://testserver/api/funil?base=teste "HTTP/1.1 200 OK"
+2026-12-30 14:49:44,366 INFO httpx2: HTTP Request: GET http://testserver/api/noticias?base=teste&limite=5000 "HTTP/1.1 200 OK"
+2026-12-30 14:49:44,371 INFO httpx2: HTTP Request: GET http://testserver/api/execucoes?base=teste "HTTP/1.1 200 OK"
+2026-12-30 14:49:44,373 INFO httpx2: HTTP Request: GET http://testserver/api/operacoes?base=teste "HTTP/1.1 200 OK"
+2026-12-30 14:49:47,085 INFO httpx2: HTTP Request: GET http://testserver/api/simulacao?base=teste "HTTP/1.1 200 OK"
+2026-12-30 14:49:47,089 INFO httpx2: HTTP Request: GET http://testserver/api/pratica?base=teste "HTTP/1.1 200 OK"
+2026-12-30 14:49:47,091 INFO httpx2: HTTP Request: GET http://testserver/api/evidencias?base=teste "HTTP/1.1 200 OK"
+2026-12-30 14:49:47,106 INFO agendado: vitrine: {"real": {"noticias": 4010, "execucoes": 71, "operacoes": 22, "simulacao": "erro: Não foi possível montar a simulação: PrecosAlterados: PETR4.SA_2026-08-22_2026-12-29.csv: o novo download difere do registrado (ajuste retroativo por proventos?). Os resultados anteriores usaram outros preços."}, "teste": {"noticias": 0, "execucoes": 0, "operacoes": 0, "simulacao": "sem_dados"}}
+2026-12-30 14:49:47,106 INFO agendado: ==== fim: vitrine (ok)
